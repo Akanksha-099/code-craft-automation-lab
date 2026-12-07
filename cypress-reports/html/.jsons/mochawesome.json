@@ -5,9 +5,9 @@
     "passes": 3,
     "pending": 0,
     "failures": 0,
-    "start": "2026-11-30T07:38:22.353Z",
-    "end": "2026-11-30T07:38:30.861Z",
-    "duration": 8508,
+    "start": "2026-12-07T07:32:54.910Z",
+    "end": "2026-12-07T07:32:59.606Z",
+    "duration": 4696,
     "testsRegistered": 3,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "3f0f9832-e9db-4e4e-9cba-ed2455d24000",
+      "uuid": "7ce9f5e9-623b-4baf-ac4e-88e13b590fa5",
       "title": "",
       "fullFile": "cypress/e2e/TC01_Homepage.cy.js",
       "file": "cypress/e2e/TC01_Homepage.cy.js",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "5e6ff55f-0338-4d66-bb80-9722c2c714fe",
+          "uuid": "4eec3a57-0bc0-4f18-b10f-c4a1a887c00f",
           "title": "Homepage Visit",
           "fullFile": "",
           "file": "",
@@ -38,7 +38,7 @@
               "title": "Verify the homepage items",
               "fullTitle": "Homepage Visit Verify the homepage items",
               "timedOut": null,
-              "duration": 3536,
+              "duration": 2184,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -47,8 +47,8 @@
               "context": "[\n  {\n    \"title\": \"cypress-mochawesome-reporter-videos-passed\",\n    \"value\": \"cypress/e2e/TC01_Homepage.cy.js\"\n  },\n  \"videos/TC01_Homepage.cy.js.mp4\"\n]",
               "code": "cy.title().should('eq', 'Automation Exercise');\ncy.get('div[class*=\"left-sidebar\"]>h2').should('have.text', \"Category\");\ncy.get('div[class*=\"left-sidebar\"]>h2').isLeftOf('div[class*=\"features_items\"]>h2');\ncy.get('div[class*=\"features_items\"]>h2').should('have.text', \"Features Items\");\ncy.get('div[class*=\"left-sidebar\"]>h2').isLeftAlignedOnScreen();\ncy.get('div[class*=\"brands_products\"]>h2').should('have.text', \"Brands\");",
               "err": {},
-              "uuid": "0be56f60-2ba3-44b9-8721-a0b94b73a669",
-              "parentUUID": "5e6ff55f-0338-4d66-bb80-9722c2c714fe",
+              "uuid": "c7cabc62-7487-4e3c-a007-c0c8f7cc8501",
+              "parentUUID": "4eec3a57-0bc0-4f18-b10f-c4a1a887c00f",
               "isHook": false,
               "skipped": false
             },
@@ -56,7 +56,7 @@
               "title": "Verify the card-layout",
               "fullTitle": "Homepage Visit Verify the card-layout",
               "timedOut": null,
-              "duration": 3499,
+              "duration": 1484,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -65,8 +65,8 @@
               "context": "[\n  {\n    \"title\": \"cypress-mochawesome-reporter-videos-passed\",\n    \"value\": \"cypress/e2e/TC01_Homepage.cy.js\"\n  },\n  \"videos/TC01_Homepage.cy.js.mp4\"\n]",
               "code": "cy.get('div[class*=\"product-image-wrapper\"]').should('be.visible');\ncy.get('div[class*=\"product-image-wrapper\"]').eq(0).find('img').should('have.attr', 'src');\ncy.get('div[class*=\"product-image-wrapper\"]').eq(0).find('h2').should('have.css', 'color', 'rgb(254, 152, 15)');\ncy.get('a[class*=\"add-to-cart\"]').eq(0).should('be.visible');\ncy.get('a[class*=\"add-to-cart\"]').eq(0).should('have.text', \"Add to cart\");\ncy.get('ul[class*=\"nav-justified\"]>li>a').eq(0).should('have.text', \"View Product\");\ncy.get('ul[class*=\"nav-justified\"]>li>a').eq(0).should('have.css', 'color', 'rgb(165, 42, 42)');",
               "err": {},
-              "uuid": "463ef78e-1426-4eda-a886-ccd7da0b99df",
-              "parentUUID": "5e6ff55f-0338-4d66-bb80-9722c2c714fe",
+              "uuid": "da6a1724-2c26-44ae-adab-014748820538",
+              "parentUUID": "4eec3a57-0bc0-4f18-b10f-c4a1a887c00f",
               "isHook": false,
               "skipped": false
             },
@@ -74,7 +74,7 @@
               "title": "Verify for the active home carousel",
               "fullTitle": "Homepage Visit Verify for the active home carousel",
               "timedOut": null,
-              "duration": 1382,
+              "duration": 966,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -83,22 +83,22 @@
               "context": "[\n  {\n    \"title\": \"cypress-mochawesome-reporter-videos-passed\",\n    \"value\": \"cypress/e2e/TC01_Homepage.cy.js\"\n  },\n  \"videos/TC01_Homepage.cy.js.mp4\"\n]",
               "code": "cy.clock();\ncy.get('div[id=\"slider-carousel\"]').find('ol[class*=\"carousel-indicators\"]>li').invoke('index').should('eq', 0); // first image is active",
               "err": {},
-              "uuid": "42777789-ebce-4998-b123-cc65d4449af9",
-              "parentUUID": "5e6ff55f-0338-4d66-bb80-9722c2c714fe",
+              "uuid": "2edb5814-8f59-41a7-8208-3cde417de90a",
+              "parentUUID": "4eec3a57-0bc0-4f18-b10f-c4a1a887c00f",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "0be56f60-2ba3-44b9-8721-a0b94b73a669",
-            "463ef78e-1426-4eda-a886-ccd7da0b99df",
-            "42777789-ebce-4998-b123-cc65d4449af9"
+            "c7cabc62-7487-4e3c-a007-c0c8f7cc8501",
+            "da6a1724-2c26-44ae-adab-014748820538",
+            "2edb5814-8f59-41a7-8208-3cde417de90a"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 8417,
+          "duration": 4634,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
