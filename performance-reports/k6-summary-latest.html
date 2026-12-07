@@ -34,7 +34,7 @@
     <div class="jumbotron jumbotron-fluid bg-white my-5">
       <div class="container px-0 mb-5">
         <h1 class="display-2 text-primary text-dark text-center">K6 Summary Report</h1>
-        <p class="text-secondary text-center">Generated at 11/30/2026, 6:01:52 AM</p>
+        <p class="text-secondary text-center">Generated at 12/7/2026, 6:03:22 AM</p>
       </div>
 
       
@@ -58,39 +58,13 @@
             <ul class="list-group">
               
                 <li class="list-group-item">
-                  <h6>Errors</h6>
+                  <h6>ContentSize</h6>
                   <ul class="list-group">
                     
                     
                     <li class="list-group-item success-block">
                     
-                      count&lt;100
-                    </li>
-                    
-                  </ul>
-                </li>
-              
-                <li class="list-group-item">
-                  <h6>http_req_duration</h6>
-                  <ul class="list-group">
-                    
-                    
-                    <li class="list-group-item success-block">
-                    
-                      p(95)&lt;500
-                    </li>
-                    
-                  </ul>
-                </li>
-              
-                <li class="list-group-item">
-                  <h6>ContentOK</h6>
-                  <ul class="list-group">
-                    
-                    
-                    <li class="list-group-item success-block">
-                    
-                      rate&gt;0.95
+                      value&lt;10000
                     </li>
                     
                   </ul>
@@ -134,13 +108,39 @@
                 </li>
               
                 <li class="list-group-item">
-                  <h6>ContentSize</h6>
+                  <h6>ContentOK</h6>
                   <ul class="list-group">
                     
                     
                     <li class="list-group-item success-block">
                     
-                      value&lt;10000
+                      rate&gt;0.95
+                    </li>
+                    
+                  </ul>
+                </li>
+              
+                <li class="list-group-item">
+                  <h6>Errors</h6>
+                  <ul class="list-group">
+                    
+                    
+                    <li class="list-group-item success-block">
+                    
+                      count&lt;100
+                    </li>
+                    
+                  </ul>
+                </li>
+              
+                <li class="list-group-item">
+                  <h6>http_req_duration</h6>
+                  <ul class="list-group">
+                    
+                    
+                    <li class="list-group-item success-block">
+                    
+                      p(95)&lt;500
                     </li>
                     
                   </ul>
@@ -190,8 +190,8 @@
                 
                   <th scope="row" class="text-secondary">2</th>
                   <td>data_received</td>
-                  <td>4883880</td>
-                  <td>40582.60222449465</td>
+                  <td>4910614</td>
+                  <td>40618.69956335744</td>
                 </tr>
                 
                 
@@ -199,8 +199,8 @@
                 
                   <th scope="row" class="text-secondary">3</th>
                   <td>data_sent</td>
-                  <td>93296</td>
-                  <td>775.2431380657291</td>
+                  <td>93716</td>
+                  <td>775.1825022857846</td>
                 </tr>
                 
                 
@@ -208,8 +208,8 @@
                 
                   <th scope="row" class="text-secondary">4</th>
                   <td>http_reqs</td>
-                  <td>901</td>
-                  <td>7.486859751728069</td>
+                  <td>906</td>
+                  <td>7.494081555667345</td>
                 </tr>
                 
                 
@@ -217,8 +217,8 @@
                 
                   <th scope="row" class="text-secondary">5</th>
                   <td>iterations</td>
-                  <td>901</td>
-                  <td>7.486859751728069</td>
+                  <td>906</td>
+                  <td>7.494081555667345</td>
                 </tr>
                 
               </tbody>
@@ -249,12 +249,12 @@
                 
                   <th scope="row" class="text-secondary">1</th>
                   <td>RTT</td>
-                  <td>19.31 ms</td>
-                  <td>30.96 ms</td>
-                  <td>19.63 ms</td>
-                  <td>17.23 ms</td>
-                  <td>21.34 ms</td>
-                  <td>21.54 ms</td>
+                  <td>14.21 ms</td>
+                  <td>29.78 ms</td>
+                  <td>14.23 ms</td>
+                  <td>11.42 ms</td>
+                  <td>15.48 ms</td>
+                  <td>15.60 ms</td>
                 </tr>
                 
                 
@@ -262,12 +262,12 @@
                 
                   <th scope="row" class="text-secondary">2</th>
                   <td>group_duration</td>
-                  <td>20.03 ms</td>
-                  <td>129.85 ms</td>
-                  <td>19.86 ms</td>
-                  <td>17.39 ms</td>
-                  <td>21.59 ms</td>
-                  <td>21.80 ms</td>
+                  <td>14.77 ms</td>
+                  <td>115.33 ms</td>
+                  <td>14.40 ms</td>
+                  <td>11.56 ms</td>
+                  <td>15.67 ms</td>
+                  <td>15.82 ms</td>
                 </tr>
                 
                 
@@ -275,8 +275,8 @@
                 
                   <th scope="row" class="text-secondary">3</th>
                   <td>http_req_blocked</td>
-                  <td>0.51 ms</td>
-                  <td>111.53 ms</td>
+                  <td>0.39 ms</td>
+                  <td>100.73 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
@@ -288,8 +288,8 @@
                 
                   <th scope="row" class="text-secondary">4</th>
                   <td>http_req_connecting</td>
-                  <td>0.21 ms</td>
-                  <td>21.14 ms</td>
+                  <td>0.15 ms</td>
+                  <td>15.02 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
@@ -301,12 +301,12 @@
                 
                   <th scope="row" class="text-secondary">5</th>
                   <td>http_req_duration</td>
-                  <td>19.31 ms</td>
-                  <td>30.96 ms</td>
-                  <td>19.63 ms</td>
-                  <td>17.23 ms</td>
-                  <td>21.34 ms</td>
-                  <td>21.54 ms</td>
+                  <td>14.21 ms</td>
+                  <td>29.78 ms</td>
+                  <td>14.23 ms</td>
+                  <td>11.42 ms</td>
+                  <td>15.48 ms</td>
+                  <td>15.60 ms</td>
                 </tr>
                 
                 
@@ -314,12 +314,12 @@
                 
                   <th scope="row" class="text-secondary">6</th>
                   <td>http_req_duration{expected_response:true}</td>
-                  <td>19.31 ms</td>
-                  <td>30.96 ms</td>
-                  <td>19.63 ms</td>
-                  <td>17.23 ms</td>
-                  <td>21.34 ms</td>
-                  <td>21.54 ms</td>
+                  <td>14.21 ms</td>
+                  <td>29.78 ms</td>
+                  <td>14.23 ms</td>
+                  <td>11.42 ms</td>
+                  <td>15.48 ms</td>
+                  <td>15.60 ms</td>
                 </tr>
                 
                 
@@ -327,12 +327,12 @@
                 
                   <th scope="row" class="text-secondary">7</th>
                   <td>http_req_receiving</td>
-                  <td>0.12 ms</td>
-                  <td>1.38 ms</td>
-                  <td>0.11 ms</td>
-                  <td>0.05 ms</td>
-                  <td>0.16 ms</td>
-                  <td>0.21 ms</td>
+                  <td>0.10 ms</td>
+                  <td>14.32 ms</td>
+                  <td>0.08 ms</td>
+                  <td>0.03 ms</td>
+                  <td>0.13 ms</td>
+                  <td>0.18 ms</td>
                 </tr>
                 
                 
@@ -340,12 +340,12 @@
                 
                   <th scope="row" class="text-secondary">8</th>
                   <td>http_req_sending</td>
-                  <td>0.09 ms</td>
+                  <td>0.08 ms</td>
                   <td>0.17 ms</td>
-                  <td>0.09 ms</td>
+                  <td>0.08 ms</td>
                   <td>0.02 ms</td>
+                  <td>0.10 ms</td>
                   <td>0.11 ms</td>
-                  <td>0.12 ms</td>
                 </tr>
                 
                 
@@ -353,8 +353,8 @@
                 
                   <th scope="row" class="text-secondary">9</th>
                   <td>http_req_tls_handshaking</td>
-                  <td>0.22 ms</td>
-                  <td>22.24 ms</td>
+                  <td>0.16 ms</td>
+                  <td>15.99 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
                   <td>0.00 ms</td>
@@ -366,12 +366,12 @@
                 
                   <th scope="row" class="text-secondary">10</th>
                   <td>http_req_waiting</td>
-                  <td>19.11 ms</td>
-                  <td>30.72 ms</td>
-                  <td>19.42 ms</td>
-                  <td>17.10 ms</td>
-                  <td>21.14 ms</td>
-                  <td>21.33 ms</td>
+                  <td>14.03 ms</td>
+                  <td>21.70 ms</td>
+                  <td>14.06 ms</td>
+                  <td>11.26 ms</td>
+                  <td>15.29 ms</td>
+                  <td>15.41 ms</td>
                 </tr>
                 
                 
@@ -379,12 +379,12 @@
                 
                   <th scope="row" class="text-secondary">11</th>
                   <td>iteration_duration</td>
-                  <td>1020.68 ms</td>
-                  <td>1130.56 ms</td>
-                  <td>1020.25 ms</td>
-                  <td>1017.64 ms</td>
-                  <td>1022.30 ms</td>
-                  <td>1022.61 ms</td>
+                  <td>1015.40 ms</td>
+                  <td>1116.48 ms</td>
+                  <td>1015.06 ms</td>
+                  <td>1011.65 ms</td>
+                  <td>1016.41 ms</td>
+                  <td>1016.67 ms</td>
                 </tr>
                 
               </tbody>
@@ -413,7 +413,7 @@
                     <th scope="row" class="text-secondary">1</th>
                     <td>ContentOK</td>
                     <td>1</td>
-                    <td>901</td>
+                    <td>906</td>
                     <td>0</td>
                   </tr>
                   
@@ -424,7 +424,7 @@
                     <td>http_req_failed</td>
                     <td>0</td>
                     <td>0</td>
-                    <td>901</td>
+                    <td>906</td>
                   </tr>
                   
                 </tbody>
